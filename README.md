@@ -24,6 +24,7 @@ I'm a Computer Engineering student at ABU Zaria and an Airtel Africa Foundation 
 
 | Project | What it is |
 |---|---|
+| [**Tidyr**](https://github.com/abdullahaamuda-code/tidyr) | Windows 11 space cleaner and file organizer with Pip, a built-in assistant powered by your own optional Groq key. Deterministic path safety checks, quarantine with one-click undo, and local DPAPI key encryption. |
 | [**Voxen**](https://github.com/abdullahaamuda-code/voxen) | Free, bring-your-own-key voice dictation for Windows. Hold a hotkey, speak in any app, and clean text lands at your cursor. |
 | [**Zero**](https://github.com/abdullahaamuda-code/zero) | A local voice agent that operates my machine. Real-time speech, a holographic HUD, and a plain-markdown memory vault that persists across sessions. |
 | [**Typo Forge**](https://github.com/abdullahaamuda-code/typo-forge) | One hotkey that repairs garbled, fast-typed text anywhere on Windows in about 1.5 seconds. Python standard library only. |
@@ -38,8 +39,9 @@ I'm a Computer Engineering student at ABU Zaria and an Airtel Africa Foundation 
 
 ## Right now
 
-- Building my portfolio
+- Just shipped Tidyr for Windows 11 cleanup and file organization
 - Voxen is out, and I use it every day
+- Building my portfolio
 - Studiengine stays live and keeps running while I focus on the above
 
 Most of my public repositories are MIT licensed. Zero is AGPL-3.0.
