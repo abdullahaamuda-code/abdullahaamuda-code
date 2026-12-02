@@ -26,7 +26,7 @@ I'm a Computer Engineering student at ABU Zaria and an Airtel Africa Foundation 
 |---|---|
 | [**Tidyr**](https://github.com/abdullahaamuda-code/tidyr) | Windows 11 space cleaner and file organizer with Pip, a built-in assistant powered by your own optional Groq key. Deterministic path safety checks, quarantine with one-click undo, and local DPAPI key encryption. |
 | [**Voxen**](https://github.com/abdullahaamuda-code/voxen) | Free, bring-your-own-key voice dictation for Windows. Hold a hotkey, speak in any app, and clean text lands at your cursor. |
-| [**Zero**](https://github.com/abdullahaamuda-code/zero) | A local voice agent that operates my machine. Real-time speech, a holographic HUD, and a plain-markdown memory vault that persists across sessions. |
+| [**Kiro**](https://github.com/abdullahaamuda-code/kiro) | Local-first Windows 11 desktop AI companion built in .NET 8 WPF. Floating visor-orb presence, Quick Panel, hands-free Live Screen Call with silent rolling vision, brokered file and Playwright browser tools, SQLite FTS5 cross-session memory, and DPAPI-encrypted BYOK key pools. |
 | [**Typo Forge**](https://github.com/abdullahaamuda-code/typo-forge) | One hotkey that repairs garbled, fast-typed text anywhere on Windows in about 1.5 seconds. Python standard library only. |
 | [**SlideBot**](https://github.com/abdullahaamuda-code/SlideBot) | Type a prompt, get a structured PowerPoint deck back. |
 
@@ -39,6 +39,7 @@ I'm a Computer Engineering student at ABU Zaria and an Airtel Africa Foundation 
 
 ## Right now
 
+- Just shipped Kiro, a local-first .NET 8 Windows desktop AI companion
 - Just shipped Tidyr for Windows 11 cleanup and file organization
 - Voxen is out, and I use it every day
 - Building my portfolio
