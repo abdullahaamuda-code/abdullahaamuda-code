@@ -2,8 +2,6 @@
 
 I build and ship software: **Studiengine**, **Cupbearer**, **Kiro**, **Motif**, and more.
 
-Computer Engineering, ABU Zaria · Airtel Africa Foundation Fellow
-
 ## Shipped
 
 ### Products
