@@ -19,7 +19,6 @@ Local-first AI infrastructure: LLM gateways, desktop agents, voice engines, and 
 |---|---|
 | [**Tidyr**](https://github.com/abdullahaamuda-code/tidyr) | Windows 11 space cleaner and file organizer with Pip, an optional BYOK Groq assistant. Deterministic path safety, quarantine with one-click undo, local DPAPI encryption. |
 | [**Zero**](https://github.com/abdullahaamuda-code/zero) | Autonomous AI operator with a real-time voice line, holographic HUD face, persistent markdown memory vault, and local system control. MIT. |
-| [**Studiengine**](https://studiengine.com.ng) | Live AI CBT exam prep for Nigerian students (JAMB, WAEC, NECO). Built solo end to end; active development paused. |
 
 ## How I build
 
